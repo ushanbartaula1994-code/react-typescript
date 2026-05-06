@@ -1,18 +1,12 @@
-// import Counter from "./components/counterApp/Counter.tsx";
-// import Form from "./components/FormValidation/Form.tsx";
-
-import Todo from "./components/TodoApp/Todo";
-
+import Todo from "./components/Todo/Todo";
 
 
 function App() {
   return (
     <div>
-      {/* <Counter/> */}
-       {/* <Form/>  */}
-       <Todo/>
+      <Todo/>
     </div>
   )
 }
 
-export default App
+export default App;
